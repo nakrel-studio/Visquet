@@ -1,9 +1,15 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/2/2026, 12:58:47 PM
+ * Generated: 12/3/2026, 5:05:44 PM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
+    {
+      "title": "バレリーコ歌ったぜ。  ＠藤村拓真/フジタク（cover）",
+      "videoId": "zi_EBj-UQ-o",
+      "publishedAt": "2026-12-03",
+      "description": "曲名：バレリーコ\n作詞作曲：みきとP\n歌：藤村拓真/フジタク\n\n本家：https://youtu.be/4Ohpj2GDbRQ"
+    },
     {
       "title": "久しぶりに贅沢したいから寿司店きたわ　@藤村拓真/フジタク",
       "videoId": "JQPgNRisPBc",
@@ -839,6 +845,12 @@ const VISQUET_ARCHIVE_DATA = {
       "videoId": "x2f60k3kICY",
       "publishedAt": "2026-11-13",
       "description": ""
+    },
+    {
+      "title": "バレリーコ歌ったぜ。  ＠藤村拓真/フジタク（cover）",
+      "videoId": "zi_EBj-UQ-o",
+      "publishedAt": "2026-12-03",
+      "description": "曲名：バレリーコ\n作詞作曲：みきとP\n歌：藤村拓真/フジタク\n\n本家：https://youtu.be/4Ohpj2GDbRQ"
     }
   ],
   "games": [
