@@ -1,9 +1,15 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/4/2026, 10:23:08 PM
+ * Generated: 12/5/2026, 10:12:23 PM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
+    {
+      "title": "とりま練習。マリオカートWii実況プレイ ＠ますはる46",
+      "videoId": "4mv3ptZPl3A",
+      "publishedAt": "2026-12-05",
+      "description": "最近ついてないっすね〜。"
+    },
     {
       "title": "バレリーコ歌ったぜ。  ＠藤村拓真/フジタク（cover）",
       "videoId": "zi_EBj-UQ-o",
@@ -1147,6 +1153,12 @@ const VISQUET_ARCHIVE_DATA = {
       "videoId": "ADuE7y3hNAk",
       "publishedAt": "2026-02-08",
       "description": "配信者：Riseca\n発信元：NAKREL Studio"
+    },
+    {
+      "title": "とりま練習。マリオカートWii実況プレイ ＠ますはる46",
+      "videoId": "4mv3ptZPl3A",
+      "publishedAt": "2026-12-05",
+      "description": "最近ついてないっすね〜。"
     }
   ],
   "popular": [
