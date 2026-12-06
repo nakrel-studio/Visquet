@@ -1,14 +1,14 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/5/2026, 10:12:23 PM
+ * Generated: 12/6/2026, 6:26:51 AM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
     {
       "title": "とりま練習。マリオカートWii実況プレイ ＠ますはる46",
-      "videoId": "4mv3ptZPl3A",
-      "publishedAt": "2026-12-05",
-      "description": "最近ついてないっすね〜。"
+      "videoId": "QZBGmxKRJyw",
+      "publishedAt": "2026-12-06",
+      "description": ""
     },
     {
       "title": "バレリーコ歌ったぜ。  ＠藤村拓真/フジタク（cover）",
@@ -607,6 +607,18 @@ const VISQUET_ARCHIVE_DATA = {
   ],
   "music": [
     {
+      "title": "バレリーコ歌ったぜ。  ＠藤村拓真/フジタク（cover）",
+      "videoId": "zi_EBj-UQ-o",
+      "publishedAt": "2026-12-03",
+      "description": "曲名：バレリーコ\n作詞作曲：みきとP\n歌：藤村拓真/フジタク\n\n本家：https://youtu.be/4Ohpj2GDbRQ"
+    },
+    {
+      "title": "失敗作少女カバー制作の編集時の映像",
+      "videoId": "x2f60k3kICY",
+      "publishedAt": "2026-11-13",
+      "description": ""
+    },
+    {
       "title": "るーぷるーぷるーぷ  A＝440正規チューニング化　【Audio】",
       "videoId": "l5yI2tp2xq4",
       "publishedAt": "2026-10-27",
@@ -845,21 +857,15 @@ const VISQUET_ARCHIVE_DATA = {
       "videoId": "Fnq6_wavwoI",
       "publishedAt": "2024-08-14",
       "description": "本家様http://www.nicovideo.jp/watch/sm15308214"
-    },
-    {
-      "title": "失敗作少女カバー制作の編集時の映像",
-      "videoId": "x2f60k3kICY",
-      "publishedAt": "2026-11-13",
-      "description": ""
-    },
-    {
-      "title": "バレリーコ歌ったぜ。  ＠藤村拓真/フジタク（cover）",
-      "videoId": "zi_EBj-UQ-o",
-      "publishedAt": "2026-12-03",
-      "description": "曲名：バレリーコ\n作詞作曲：みきとP\n歌：藤村拓真/フジタク\n\n本家：https://youtu.be/4Ohpj2GDbRQ"
     }
   ],
   "games": [
+    {
+      "title": "とりま練習。マリオカートWii実況プレイ ＠ますはる46",
+      "videoId": "QZBGmxKRJyw",
+      "publishedAt": "2026-12-06",
+      "description": ""
+    },
     {
       "title": "131112生配信アーカイブ　東方輝針城を死に物狂いでプレイした。＠藤村拓真/フジタク ＃ゲーム実況　",
       "videoId": "66hsHk7TGzE",
@@ -1153,12 +1159,6 @@ const VISQUET_ARCHIVE_DATA = {
       "videoId": "ADuE7y3hNAk",
       "publishedAt": "2026-02-08",
       "description": "配信者：Riseca\n発信元：NAKREL Studio"
-    },
-    {
-      "title": "とりま練習。マリオカートWii実況プレイ ＠ますはる46",
-      "videoId": "4mv3ptZPl3A",
-      "publishedAt": "2026-12-05",
-      "description": "最近ついてないっすね〜。"
     }
   ],
   "popular": [
