@@ -1,9 +1,15 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/6/2026, 10:17:07 PM
+ * Generated: 12/8/2026, 4:05:18 AM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
+    {
+      "title": "【ホーラーゲーム】#1 ビビりまくったwwww 青鬼実況プレイ ＠藤村拓真/フジタク",
+      "videoId": "OMyKCJVmuYo",
+      "publishedAt": "2026-12-07",
+      "description": "案外逃げるの簡単説\n青鬼も最初はパソコンゲームだったらしい。\n\nダウンロードリンク貼っておきます↓\n\nApp store→ https://apps.apple.com/jp/app/%E9%9D%92%E9%AC%BC/id1249924192\n\nGoogle Play store→ https://play.google.com/store/apps/details?id=jp.uuum.blueman1&pcampaignid=web_share"
+    },
     {
       "title": "とりま練習。マリオカートWii実況プレイ ＠ますはる46",
       "videoId": "QZBGmxKRJyw",
@@ -860,6 +866,12 @@ const VISQUET_ARCHIVE_DATA = {
     }
   ],
   "games": [
+    {
+      "title": "【ホーラーゲーム】#1 ビビりまくったwwww 青鬼実況プレイ ＠藤村拓真/フジタク",
+      "videoId": "OMyKCJVmuYo",
+      "publishedAt": "2026-12-07",
+      "description": "案外逃げるの簡単説\n青鬼も最初はパソコンゲームだったらしい。\n\nダウンロードリンク貼っておきます↓\n\nApp store→ https://apps.apple.com/jp/app/%E9%9D%92%E9%AC%BC/id1249924192\n\nGoogle Play store→ https://play.google.com/store/apps/details?id=jp.uuum.blueman1&pcampaignid=web_share"
+    },
     {
       "title": "とりま練習。マリオカートWii実況プレイ ＠ますはる46",
       "videoId": "QZBGmxKRJyw",
