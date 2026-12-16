@@ -132,14 +132,15 @@
 
             <div class="mb-6">
                 <h1 id="video-title" class="text-xl md:text-xl font-bold tracking-tight text-[#000] dark:text-white leading-snug">LOADING ARCHIVE...</h1>
-                <div class="mt-3 flex flex-wrap items-center gap-4 text-xs font-mono text-gray-400 dark:text-gray-500 uppercase">
+                <div class="mt-3 flex flex-wrap items-center gap-3 text-xs font-mono text-gray-400 dark:text-gray-500 uppercase">
                     <span id="video-date" class="font-semibold text-gray-700 dark:text-white">---</span>
                     <span id="video-id" class="text-gray-400 dark:text-gray-600 text-[10px]">ID: ---</span>
+                    <span id="video-rank-badge" class="hidden px-2 py-0.5 text-[10px] font-bold tracking-wider rounded-none border"></span>
                 </div>
 
                 <div class="mt-4 flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-wider">
                     <div class="border border-gray-200 dark:border-[#222225] px-4 py-2 bg-[#f0f2f5] dark:bg-[#0a0a0c] text-gray-500 dark:text-gray-400 font-bold">
-                        👁 <span id="view-count" class="text-gray-950 dark:text-white">0</span>
+                        👁 <span id="view-count" class="text-gray-950 dark:text-white transition-colors">0</span>
                     </div>
 
                     <button id="like-btn" class="group border border-gray-300 dark:border-[#222225] bg-white dark:bg-[#141417] hover:bg-blue-50/50 dark:hover:bg-blue-950/20 px-2 py-1 text-gray-600 dark:text-gray-300 transition-all duration-200 active:scale-90 flex items-center gap-2 rounded-none relative">
@@ -242,6 +243,84 @@
           });
         }
 
+        function getViewRankInfo(views) {
+            const count = Number(views) || 0;
+
+            if (count >= 500) {
+                return {
+                    label: "MASTER",
+                    numberClass: "text-rose-600 dark:text-rose-400",
+                    badgeClass: "bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/40"
+                };
+            }
+            if (count >= 400) {
+                return {
+                    label: "DIAMOND",
+                    numberClass: "text-purple-600 dark:text-purple-400",
+                    badgeClass: "bg-purple-500/15 text-purple-700 dark:text-purple-300 border-purple-500/40"
+                };
+            }
+            if (count >= 300) {
+                return {
+                    label: "PLATINUM",
+                    numberClass: "text-indigo-600 dark:text-indigo-400",
+                    badgeClass: "bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border-indigo-500/40"
+                };
+            }
+            if (count >= 200) {
+                return {
+                    label: "GOLD",
+                    numberClass: "text-amber-600 dark:text-amber-400",
+                    badgeClass: "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/40"
+                };
+            }
+            if (count >= 100) {
+                return {
+                    label: "SILVER",
+                    numberClass: "text-slate-600 dark:text-slate-300",
+                    badgeClass: "bg-slate-400/20 text-slate-700 dark:text-slate-200 border-slate-400/40"
+                };
+            }
+            if (count >= 50) {
+                return {
+                    label: "BRONZE",
+                    numberClass: "text-orange-700 dark:text-orange-400",
+                    badgeClass: "bg-orange-700/15 text-orange-800 dark:text-orange-300 border-orange-700/40"
+                };
+            }
+
+            return null;
+        }
+
+        function applyViewRankUI(views) {
+            const viewCountEl = document.getElementById('view-count');
+            const badgeEl = document.getElementById('video-rank-badge');
+            if (!viewCountEl || !badgeEl) return;
+
+            const allNumberColors = [
+                "text-gray-950", "dark:text-white",
+                "text-rose-600", "dark:text-rose-400",
+                "text-purple-600", "dark:text-purple-400",
+                "text-indigo-600", "dark:text-indigo-400",
+                "text-amber-600", "dark:text-amber-400",
+                "text-slate-600", "dark:text-slate-300",
+                "text-orange-700", "dark:text-orange-400"
+            ];
+            viewCountEl.classList.remove(...allNumberColors);
+
+            const rank = getViewRankInfo(views);
+            if (!rank) {
+                viewCountEl.classList.add("text-gray-950", "dark:text-white");
+                badgeEl.className = "hidden px-2 py-0.5 text-[10px] font-bold tracking-wider rounded-none border";
+                badgeEl.innerText = "";
+                return;
+            }
+
+            viewCountEl.classList.add(...rank.numberClass.split(" "));
+            badgeEl.className = `inline-flex items-center px-2 py-0.5 text-[10px] font-bold tracking-wider rounded-none border ${rank.badgeClass}`;
+            badgeEl.innerText = rank.label;
+        }
+
         document.addEventListener("DOMContentLoaded", () => {
             window.syncTheme(); 
 
@@ -305,55 +384,49 @@
             renderTrendingAds();
             renderPopularRanking();
         
-            // イベントリスナーの登録（DOMContentLoaded 内に追加）
-const saveBtn = document.getElementById('save-btn');
-if (saveBtn) {
-    saveBtn.addEventListener('click', handleSaveToggle);
-    updateSaveButtonUI(); // 初期表示チェック
-}
+            const saveBtn = document.getElementById('save-btn');
+            if (saveBtn) {
+                saveBtn.addEventListener('click', handleSaveToggle);
+                updateSaveButtonUI();
+            }
 
-// 保存ボタンのクリック処理
-function handleSaveToggle(event) {
-    if (!currentVideoId) return;
+            function handleSaveToggle(event) {
+                if (!currentVideoId) return;
 
-    let savedList = JSON.parse(localStorage.getItem('visquet_saved_videos') || '[]');
-    const isSaved = savedList.includes(currentVideoId);
+                let savedList = JSON.parse(localStorage.getItem('visquet_saved_videos') || '[]');
+                const isSaved = savedList.includes(currentVideoId);
 
-    if (isSaved) {
-        // 保存解除
-        savedList = savedList.filter(id => id !== currentVideoId);
-        createPopupText(event, "REMOVED", "text-gray-500 font-bold");
-    } else {
-        // 保存追加
-        savedList.push(currentVideoId);
-        createPopupText(event, "SAVED!", "text-yellow-500 font-bold");
-    }
+                if (isSaved) {
+                    savedList = savedList.filter(id => id !== currentVideoId);
+                    createPopupText(event, "REMOVED", "text-gray-500 font-bold");
+                } else {
+                    savedList.push(currentVideoId);
+                    createPopupText(event, "SAVED!", "text-yellow-500 font-bold");
+                }
 
-    localStorage.setItem('visquet_saved_videos', JSON.stringify(savedList));
-    updateSaveButtonUI();
-}
+                localStorage.setItem('visquet_saved_videos', JSON.stringify(savedList));
+                updateSaveButtonUI();
+            }
 
-// 保存状態に応じたボタンデザイン更新
-function updateSaveButtonUI() {
-    const saveBtn = document.getElementById('save-btn');
-    const saveIcon = document.getElementById('save-icon');
-    const saveText = document.getElementById('save-text');
-    if (!saveBtn || !currentVideoId) return;
+            function updateSaveButtonUI() {
+                const saveBtn = document.getElementById('save-btn');
+                const saveIcon = document.getElementById('save-icon');
+                const saveText = document.getElementById('save-text');
+                if (!saveBtn || !currentVideoId) return;
 
-    const savedList = JSON.parse(localStorage.getItem('visquet_saved_videos') || '[]');
-    const isSaved = savedList.includes(currentVideoId);
+                const savedList = JSON.parse(localStorage.getItem('visquet_saved_videos') || '[]');
+                const isSaved = savedList.includes(currentVideoId);
 
-    if (isSaved) {
-        saveIcon.innerText = '💚';
-        saveText.innerText = '保存済み';
-        saveBtn.classList.add('text-yellow-600', 'dark:text-yellow-400', 'border-yellow-400');
-    } else {
-        saveIcon.innerText = '🩷';
-        saveText.innerText = '保存';
-        saveBtn.classList.remove('text-yellow-600', 'dark:text-yellow-400', 'border-yellow-400');
-    }
-}
-
+                if (isSaved) {
+                    saveIcon.innerText = '💚';
+                    saveText.innerText = '保存済み';
+                    saveBtn.classList.add('text-yellow-600', 'dark:text-yellow-400', 'border-yellow-400');
+                } else {
+                    saveIcon.innerText = '🩷';
+                    saveText.innerText = '保存';
+                    saveBtn.classList.remove('text-yellow-600', 'dark:text-yellow-400', 'border-yellow-400');
+                }
+            }
         });
 
         async function initLocalCounters() {
@@ -365,6 +438,8 @@ function updateSaveButtonUI() {
                 try {
                     await setDoc(docRef, { views: increment(1), lastUpdatedAt: serverTimestamp() }, { merge: true });
                     sessionStorage.setItem(`v_session_${currentVideoId}`, "true");
+                    localStorage.removeItem(`vm_time_${currentVideoId}`);
+                    localStorage.removeItem(`vm_cache_${currentVideoId}`);
                 } catch (e) {
                     console.error("Firebase Views Sync Error:", e);
                 }
@@ -402,10 +477,13 @@ function updateSaveButtonUI() {
                 document.getElementById('view-count').innerText = formatCount(rawViews);
                 document.getElementById('like-count').innerText = formatCount(rawLikes);
                 document.getElementById('fire-count').innerText = formatCount(rawFires);
+                applyViewRankUI(rawViews);
             } else {
+                rawViews = 0;
                 document.getElementById('view-count').innerText = "0";
                 document.getElementById('like-count').innerText = "0";
                 document.getElementById('fire-count').innerText = "0";
+                applyViewRankUI(0);
             }
 
             if (localStorage.getItem(`l_user_${currentVideoId}`)) disableLikeButtonUI();
@@ -932,4 +1010,3 @@ function updateSaveButtonUI() {
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"fef89f25720f441b971c2ffe303cba49","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
 </html>
-```[cite: 2]
