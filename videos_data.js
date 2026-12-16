@@ -1,6 +1,6 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/16/2026, 3:49:13 PM
+ * Generated: 12/16/2026, 10:31:08 PM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
@@ -11,7 +11,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "ホーラーゲームwwwww 普通に誤字りました\n案外逃げるの簡単説\n青鬼も最初はパソコンゲームだったらしい。\n\nダウンロードリンク貼っておきます↓\n\nApp store→ https://apps.apple.com/jp/app/%E9%9D%92%E9%AC%BC/id1249924192\n\nGoogle Play store→ https://play.google.com/store/apps/details?id=jp.uuum.blueman1&pcampaignid=web_share"
     },
     {
-      "title": "とりま練習。マリオカートWii実況プレイ ＠ますはる46",
+      "title": "#5 とりま練習。マリオカートWii実況プレイ ＠ますはる46",
       "videoId": "QZBGmxKRJyw",
       "publishedAt": "2026-12-06",
       "description": ""
@@ -161,7 +161,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": ""
     },
     {
-      "title": "連続一位🥇獲得！ますはる46 マリオカートWii配信　#実況プレイ",
+      "title": "#4 連続一位🥇獲得！ますはる46 マリオカートWii配信　#実況プレイ",
       "videoId": "fhYldLubO1U",
       "publishedAt": "2026-08-24",
       "description": "どうもますはる46です。これからも邁進していきます"
@@ -173,7 +173,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "お久しぶりです。しばらく投稿できてなかったのですがクリアにどんどん向かってるのでこれからもよろしくお願いします。"
     },
     {
-      "title": "カーブに失敗するますはる46のマリカー実況プレイ　#マリオカートWii ＃ゲーム実況",
+      "title": "#3 カーブに失敗するますはる46のマリカー実況プレイ　#マリオカートWii ＃ゲーム実況",
       "videoId": "EejbEv9Dxe4",
       "publishedAt": "2026-08-19",
       "description": "あまりにもダメだったので5分で終わりました。\n次回リベンジします。"
@@ -245,13 +245,13 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "Richardが訪問"
     },
     {
-      "title": "スターで無双したまま奈落に堕ちるますはる46wwwwww #マリオカートWii#ゲーム実況",
+      "title": "#2 スターで無双したまま奈落に堕ちるますはる46wwwwww #マリオカートWii#ゲーム実況",
       "videoId": "5MatyznDydE",
       "publishedAt": "2026-07-15",
       "description": "ブチギレ注意"
     },
     {
-      "title": "ますはる46がマリオカートWiiを実況プレイしたwww",
+      "title": "ますはる46がマリオカートWiiを実況プレイしたwww 【初投稿】",
       "videoId": "MHB0yZ5Joi8",
       "publishedAt": "2026-07-12",
       "description": "操作むずい"
@@ -867,7 +867,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "ホーラーゲームwwwww 普通に誤字りました\n案外逃げるの簡単説\n青鬼も最初はパソコンゲームだったらしい。\n\nダウンロードリンク貼っておきます↓\n\nApp store→ https://apps.apple.com/jp/app/%E9%9D%92%E9%AC%BC/id1249924192\n\nGoogle Play store→ https://play.google.com/store/apps/details?id=jp.uuum.blueman1&pcampaignid=web_share"
     },
     {
-      "title": "とりま練習。マリオカートWii実況プレイ ＠ますはる46",
+      "title": "#5 とりま練習。マリオカートWii実況プレイ ＠ますはる46",
       "videoId": "QZBGmxKRJyw",
       "publishedAt": "2026-12-06",
       "description": ""
@@ -933,7 +933,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "コンピューターがチートすんなや\n\nとうとうこの日がやってまいりました。いよいよノーマルエンド回収です！\n真エンディングはのちの番外編で回収する予定です。"
     },
     {
-      "title": "連続一位🥇獲得！ますはる46 マリオカートWii配信　#実況プレイ",
+      "title": "#4 連続一位🥇獲得！ますはる46 マリオカートWii配信　#実況プレイ",
       "videoId": "fhYldLubO1U",
       "publishedAt": "2026-08-24",
       "description": "どうもますはる46です。これからも邁進していきます"
@@ -945,7 +945,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "お久しぶりです。しばらく投稿できてなかったのですがクリアにどんどん向かってるのでこれからもよろしくお願いします。"
     },
     {
-      "title": "カーブに失敗するますはる46のマリカー実況プレイ　#マリオカートWii ＃ゲーム実況",
+      "title": "#3 カーブに失敗するますはる46のマリカー実況プレイ　#マリオカートWii ＃ゲーム実況",
       "videoId": "EejbEv9Dxe4",
       "publishedAt": "2026-08-19",
       "description": "あまりにもダメだったので5分で終わりました。\n次回リベンジします。"
@@ -981,13 +981,13 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "あまり進展ないですがとんでもない目に遭ってしまいました。\n前回の動画→ https://nakrel-visquet.com/watch.html?id=eCofkVZCAes"
     },
     {
-      "title": "スターで無双したまま奈落に堕ちるますはる46wwwwww #マリオカートWii#ゲーム実況",
+      "title": "#2 スターで無双したまま奈落に堕ちるますはる46wwwwww #マリオカートWii#ゲーム実況",
       "videoId": "5MatyznDydE",
       "publishedAt": "2026-07-15",
       "description": "ブチギレ注意"
     },
     {
-      "title": "ますはる46がマリオカートWiiを実況プレイしたwww",
+      "title": "ますはる46がマリオカートWiiを実況プレイしたwww 【初投稿】",
       "videoId": "MHB0yZ5Joi8",
       "publishedAt": "2026-07-12",
       "description": "操作むずい"
@@ -1511,13 +1511,13 @@ const VISQUET_ARCHIVE_DATA = {
       "description": ""
     },
     {
-      "title": "ますはる46がマリオカートWiiを実況プレイしたwww",
+      "title": "ますはる46がマリオカートWiiを実況プレイしたwww 【初投稿】",
       "videoId": "MHB0yZ5Joi8",
       "publishedAt": "2026-07-12",
       "description": "操作むずい"
     },
     {
-      "title": "スターで無双したまま奈落に堕ちるますはる46wwwwww #マリオカートWii#ゲーム実況",
+      "title": "#2 スターで無双したまま奈落に堕ちるますはる46wwwwww #マリオカートWii#ゲーム実況",
       "videoId": "5MatyznDydE",
       "publishedAt": "2026-07-15",
       "description": "ブチギレ注意"
@@ -1583,7 +1583,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "ノリとその場の勢いで"
     },
     {
-      "title": "カーブに失敗するますはる46のマリカー実況プレイ　#マリオカートWii ＃ゲーム実況",
+      "title": "#3 カーブに失敗するますはる46のマリカー実況プレイ　#マリオカートWii ＃ゲーム実況",
       "videoId": "EejbEv9Dxe4",
       "publishedAt": "2026-08-19",
       "description": "あまりにもダメだったので5分で終わりました。\n次回リベンジします。"
@@ -1595,7 +1595,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "お久しぶりです。しばらく投稿できてなかったのですがクリアにどんどん向かってるのでこれからもよろしくお願いします。"
     },
     {
-      "title": "連続一位🥇獲得！ますはる46 マリオカートWii配信　#実況プレイ",
+      "title": "#4 連続一位🥇獲得！ますはる46 マリオカートWii配信　#実況プレイ",
       "videoId": "fhYldLubO1U",
       "publishedAt": "2026-08-24",
       "description": "どうもますはる46です。これからも邁進していきます"
