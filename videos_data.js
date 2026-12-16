@@ -1,6 +1,6 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/16/2026, 7:18:48 AM
+ * Generated: 12/16/2026, 3:49:13 PM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
@@ -219,12 +219,6 @@ const VISQUET_ARCHIVE_DATA = {
       "videoId": "iElb3y63fSg",
       "publishedAt": "2026-07-29",
       "description": "もはや才能レベル"
-    },
-    {
-      "title": "【初心者】初めてのマリオカートWii Riz実況プレイ",
-      "videoId": "bGlhsRMh4bo",
-      "publishedAt": "2026-07-22",
-      "description": "初心者にしては出来た方でしょ？\nホラーゲームも頑張るのでよろしく🙏"
     },
     {
       "title": "分からなすぎる　#5 狂い月 Richard実況プレイ　【ホラーゲーム】",
@@ -975,12 +969,6 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "家の地下に病棟？医療施設？とても巨大になっていく。更に内容も深まるばかり。\n赤ちゃんみたいな声の新種の化け物出てきた。トラップのように出てくるからちょっと厄介\n\n前回の動画→ https://nakrel-visquet.com/watch.html?id=Njcoa1X3R2E"
     },
     {
-      "title": "【初心者】初めてのマリオカートWii Riz実況プレイ",
-      "videoId": "bGlhsRMh4bo",
-      "publishedAt": "2026-07-22",
-      "description": "初心者にしては出来た方でしょ？\nホラーゲームも頑張るのでよろしく🙏"
-    },
-    {
       "title": "分からなすぎる　#5 狂い月 Richard実況プレイ　【ホラーゲーム】",
       "videoId": "BrfFFT8JEhQ",
       "publishedAt": "2026-07-22",
@@ -1551,12 +1539,6 @@ const VISQUET_ARCHIVE_DATA = {
       "videoId": "BrfFFT8JEhQ",
       "publishedAt": "2026-07-22",
       "description": "分からなすぎたので6年前の配信者さんの実況を参考にしました。\nこれはまじむずい。\n\n前回の動画→ https://nakrel-visquet.com/watch.html?id=qS5lq7sDQaI\n\n観光地巡りもやってます！\n\n高尾山→ https://nakrel-visquet.com/watch.html?id=e2ogHZ06pVw\n\n奥多摩湖→ https://nakrel-visquet.com/watch.html?id=6hLFdNz1k6Y"
-    },
-    {
-      "title": "【初心者】初めてのマリオカートWii Riz実況プレイ",
-      "videoId": "bGlhsRMh4bo",
-      "publishedAt": "2026-07-22",
-      "description": "初心者にしては出来た方でしょ？\nホラーゲームも頑張るのでよろしく🙏"
     },
     {
       "title": "楽しいお寿司屋さん　藤村拓真/フジタク",
