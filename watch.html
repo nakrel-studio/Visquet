@@ -135,9 +135,9 @@
                 <div class="mt-3 flex flex-wrap items-center gap-3 text-xs font-mono text-gray-400 dark:text-gray-500">
                     <span id="video-date" class="font-semibold text-gray-700 dark:text-white uppercase">---</span>
                     <span id="video-id" class="text-gray-400 dark:text-gray-600 text-[10px] uppercase">ID: ---</span>
-                    <span id="video-rank-wrap" class="hidden items-center gap-1.5 text-[10px] text-gray-900 dark:text-gray-100">
-                        <span id="video-rank-badge" class="inline-flex items-center px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase rounded-none border"></span>
-                        <span>バッチを獲得！</span>
+                    <span id="video-rank-wrap" class="hidden items-center gap-1.5 text-[10px] text-gray-500 dark:text-gray-400">
+                        <button type="button" id="video-rank-badge" class="inline-flex items-center px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase rounded-none border cursor-pointer hover:opacity-80 active:scale-95 transition"></button>
+                        <span>を獲得</span>
                     </span>
                 </div>
 
@@ -198,6 +198,17 @@
         </section>
     </main>
 
+    <!-- ランクバッジ説明ポップアップ -->
+    <div id="rank-info-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-xs p-4" role="dialog" aria-modal="true" aria-labelledby="rank-modal-title">
+        <div class="w-full max-w-sm bg-white dark:bg-[#141417] border border-gray-200 dark:border-[#222225] p-5 shadow-2xl rounded-none">
+            <div class="flex items-start justify-between gap-3 border-b border-gray-200 dark:border-zinc-800 pb-3 mb-4">
+                <h3 id="rank-modal-title" class="text-sm font-bold text-gray-900 dark:text-white tracking-wide"></h3>
+                <button type="button" id="rank-modal-close" class="text-xs font-mono text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 px-1.5 py-0.5 cursor-pointer" aria-label="閉じる">✕</button>
+            </div>
+            <p id="rank-modal-desc" class="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed"></p>
+        </div>
+    </div>
+
 <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
         import { getFirestore, doc, setDoc, increment, getDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
@@ -215,6 +226,7 @@
         const db = getFirestore(app);
 
         let currentVideoId = null;
+        let currentRankInfo = null;
         let rawViews = 0;
         let rawLikes = 0;
         let rawFires = 0;
@@ -252,6 +264,7 @@
             if (count >= 500) {
                 return {
                     label: "MASTER",
+                    threshold: 500,
                     numberClass: "text-rose-600 dark:text-rose-400",
                     badgeClass: "bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/40"
                 };
@@ -259,6 +272,7 @@
             if (count >= 400) {
                 return {
                     label: "DIAMOND",
+                    threshold: 400,
                     numberClass: "text-purple-600 dark:text-purple-400",
                     badgeClass: "bg-purple-500/15 text-purple-700 dark:text-purple-300 border-purple-500/40"
                 };
@@ -266,13 +280,15 @@
             if (count >= 300) {
                 return {
                     label: "GOLD",
+                    threshold: 300,
                     numberClass: "text-amber-600 dark:text-amber-400",
                     badgeClass: "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/40"
                 };
             }
             if (count >= 200) {
                 return {
-                    label: "EMERALD",
+                    label: "GREEN",
+                    threshold: 200,
                     numberClass: "text-emerald-600 dark:text-emerald-400",
                     badgeClass: "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/40"
                 };
@@ -280,6 +296,7 @@
             if (count >= 100) {
                 return {
                     label: "BRONZE",
+                    threshold: 100,
                     numberClass: "text-orange-700 dark:text-orange-400",
                     badgeClass: "bg-orange-700/15 text-orange-800 dark:text-orange-300 border-orange-700/40"
                 };
@@ -287,6 +304,7 @@
             if (count >= 50) {
                 return {
                     label: "STARTER",
+                    threshold: 50,
                     numberClass: "text-sky-600 dark:text-sky-400",
                     badgeClass: "bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-500/40"
                 };
@@ -313,6 +331,8 @@
             viewCountEl.classList.remove(...allNumberColors);
 
             const rank = getViewRankInfo(views);
+            currentRankInfo = rank;
+
             if (!rank) {
                 viewCountEl.classList.add("text-gray-950", "dark:text-white");
                 wrapEl.className = "hidden items-center gap-1.5 text-[10px] text-gray-500 dark:text-gray-400";
@@ -322,8 +342,29 @@
 
             viewCountEl.classList.add(...rank.numberClass.split(" "));
             wrapEl.className = "inline-flex items-center gap-1.5 text-[10px] text-gray-500 dark:text-gray-400";
-            badgeEl.className = `inline-flex items-center px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase rounded-none border ${rank.badgeClass}`;
+            badgeEl.className = `inline-flex items-center px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase rounded-none border cursor-pointer hover:opacity-80 active:scale-95 transition ${rank.badgeClass}`;
             badgeEl.innerText = rank.label;
+        }
+
+        function openRankInfoModal() {
+            if (!currentRankInfo) return;
+            const modal = document.getElementById('rank-info-modal');
+            const titleEl = document.getElementById('rank-modal-title');
+            const descEl = document.getElementById('rank-modal-desc');
+            if (!modal || !titleEl || !descEl) return;
+
+            titleEl.innerText = `”${currentRankInfo.label}”バッチとは`;
+            descEl.innerText = `再生数${currentRankInfo.threshold}回以上更新した場合に付与されるバッチです`;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeRankInfoModal() {
+            const modal = document.getElementById('rank-info-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
         }
 
         document.addEventListener("DOMContentLoaded", () => {
@@ -333,6 +374,21 @@
                 if (localStorage.getItem('visquet-theme') === 'system') {
                     window.syncTheme();
                 }
+            });
+
+            const rankBadgeBtn = document.getElementById('video-rank-badge');
+            const rankModal = document.getElementById('rank-info-modal');
+            const rankModalClose = document.getElementById('rank-modal-close');
+
+            if (rankBadgeBtn) rankBadgeBtn.addEventListener('click', openRankInfoModal);
+            if (rankModalClose) rankModalClose.addEventListener('click', closeRankInfoModal);
+            if (rankModal) {
+                rankModal.addEventListener('click', (e) => {
+                    if (e.target === rankModal) closeRankInfoModal();
+                });
+            }
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closeRankInfoModal();
             });
 
             const urlParams = new URLSearchParams(window.location.search);
@@ -1015,4 +1071,5 @@
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"fef89f25720f441b971c2ffe303cba49","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
 </html>
+
 
