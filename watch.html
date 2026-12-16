@@ -287,7 +287,7 @@
             }
             if (count >= 200) {
                 return {
-                    label: "GREEN",
+                    label: "EMERALD",
                     threshold: 200,
                     numberClass: "text-emerald-600 dark:text-emerald-400",
                     badgeClass: "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/40"
@@ -353,8 +353,8 @@
             const descEl = document.getElementById('rank-modal-desc');
             if (!modal || !titleEl || !descEl) return;
 
-            titleEl.innerText = `”${currentRankInfo.label}”バッチとは`;
-            descEl.innerText = `再生数${currentRankInfo.threshold}回以上更新した場合に付与されるバッチです`;
+            titleEl.innerText = `${currentRankInfo.label}バッチとは`;
+            descEl.innerText = `再生数${currentRankInfo.threshold}回以上更新した動画に付与されるバッチです`;
 
             modal.classList.remove('hidden');
             modal.classList.add('flex');
