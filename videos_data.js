@@ -1,9 +1,15 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/16/2026, 10:31:08 PM
+ * Generated: 12/17/2026, 7:35:47 PM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
+    {
+      "title": "#6 リベンジ試みるもまた大敗しました😭　マリオカートWii実況プレイ @ますはる46",
+      "videoId": "ihNvj20gsbo",
+      "publishedAt": "2026-12-17",
+      "description": ""
+    },
     {
       "title": "【ホラーゲーム】#1 ビビりまくったwwww 青鬼実況プレイ ＠藤村拓真/フジタク",
       "videoId": "OMyKCJVmuYo",
@@ -860,6 +866,12 @@ const VISQUET_ARCHIVE_DATA = {
     }
   ],
   "games": [
+    {
+      "title": "#6 リベンジ試みるもまた大敗しました😭　マリオカートWii実況プレイ @ますはる46",
+      "videoId": "ihNvj20gsbo",
+      "publishedAt": "2026-12-17",
+      "description": ""
+    },
     {
       "title": "【ホラーゲーム】#1 ビビりまくったwwww 青鬼実況プレイ ＠藤村拓真/フジタク",
       "videoId": "OMyKCJVmuYo",
