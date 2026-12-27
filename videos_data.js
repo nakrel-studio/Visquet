@@ -1,6 +1,6 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/27/2026, 4:32:26 PM
+ * Generated: 12/27/2026, 4:41:35 PM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
@@ -404,7 +404,7 @@ const VISQUET_ARCHIVE_DATA = {
       "title": "RIZのヘンゼルとグレーテルDS実況プレイ　#ふりーむ  #フリーゲーム #ホラーゲーム #実況",
       "videoId": "MTsGzmu2uXw",
       "publishedAt": "2026-05-07",
-      "description": "配信：RIZ(Riseca)"
+      "description": ""
     },
     {
       "title": "輝く針の小人族 ～ Little Princess - YUKOV BAND cover 【東方アレンジ】",
@@ -530,7 +530,7 @@ const VISQUET_ARCHIVE_DATA = {
       "title": "#2 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "nc8VjEIndLY",
       "publishedAt": "2026-02-15",
-      "description": "タイトル：#2 狂い月実況プレイ/Riz\n配信者：Riseca\n発信元：NAKRELStudio"
+      "description": ""
     },
     {
       "title": "墨染の櫻〜Sleeping memory〜 【off vocal】",
@@ -542,7 +542,7 @@ const VISQUET_ARCHIVE_DATA = {
       "title": "#1 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "ADuE7y3hNAk",
       "publishedAt": "2026-02-08",
-      "description": "配信者：Riseca\n発信元：NAKREL Studio"
+      "description": ""
     },
     {
       "title": "キーボード壊れた",
@@ -1086,7 +1086,7 @@ const VISQUET_ARCHIVE_DATA = {
       "title": "RIZのヘンゼルとグレーテルDS実況プレイ　#ふりーむ  #フリーゲーム #ホラーゲーム #実況",
       "videoId": "MTsGzmu2uXw",
       "publishedAt": "2026-05-07",
-      "description": "配信：RIZ(Riseca)"
+      "description": ""
     },
     {
       "title": "2005年リリースのThe houseというホラーゲームをRichardがプレイする！",
@@ -1176,13 +1176,13 @@ const VISQUET_ARCHIVE_DATA = {
       "title": "#2 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "nc8VjEIndLY",
       "publishedAt": "2026-02-15",
-      "description": "タイトル：#2 狂い月実況プレイ/Riz\n配信者：Riseca\n発信元：NAKRELStudio"
+      "description": ""
     },
     {
       "title": "#1 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "ADuE7y3hNAk",
       "publishedAt": "2026-02-08",
-      "description": "配信者：Riseca\n発信元：NAKREL Studio"
+      "description": ""
     }
   ],
   "popular": [
@@ -1304,7 +1304,7 @@ const VISQUET_ARCHIVE_DATA = {
       "title": "RIZのヘンゼルとグレーテルDS実況プレイ　#ふりーむ  #フリーゲーム #ホラーゲーム #実況",
       "videoId": "MTsGzmu2uXw",
       "publishedAt": "2026-05-07",
-      "description": "配信：RIZ(Riseca)"
+      "description": ""
     },
     {
       "title": "#3 オイクメネ実況プレイ/Richard",
@@ -1322,7 +1322,7 @@ const VISQUET_ARCHIVE_DATA = {
       "title": "#1 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "ADuE7y3hNAk",
       "publishedAt": "2026-02-08",
-      "description": "配信者：Riseca\n発信元：NAKREL Studio"
+      "description": ""
     },
     {
       "title": "輝く針の小人族 ～ Little Princess - YUKOV BAND cover 【東方アレンジ】",
@@ -1352,7 +1352,7 @@ const VISQUET_ARCHIVE_DATA = {
       "title": "#2 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "nc8VjEIndLY",
       "publishedAt": "2026-02-15",
-      "description": "タイトル：#2 狂い月実況プレイ/Riz\n配信者：Riseca\n発信元：NAKRELStudio"
+      "description": ""
     },
     {
       "title": "メンヘラフレシア実況プレイ/藤村拓真",
