@@ -1,9 +1,15 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/26/2026, 7:18:43 PM
+ * Generated: 12/27/2026, 4:32:26 PM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
+    {
+      "title": "part1 7回6失点初戦敗退です。パワプロ実況プレイ@Richard #パワフルプロ野球シリーズ",
+      "videoId": "CP0bKPT6L8I",
+      "publishedAt": "2026-12-27",
+      "description": ""
+    },
     {
       "title": "#6 リベンジ試みるもまた大敗しました😭　マリオカートWii実況プレイ @ますはる46",
       "videoId": "ihNvj20gsbo",
@@ -113,7 +119,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": ""
     },
     {
-      "title": "監禁されてる地下室からどう脱出する？　Hang Up /Riseca 実況プレイ　#ホラーゲーム",
+      "title": "監禁されてる地下室からどう脱出する？　Hang Up /Riz(Riseca) 実況プレイ　#ホラーゲーム",
       "videoId": "2k_1T47MvKM",
       "publishedAt": "2026-09-27",
       "description": "初めて3Dホラーゲームプレイしたけどめっちゃ新鮮な感じ。"
@@ -137,19 +143,19 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "楽曲:もう恋なんてしない\n\n作詞作曲:槇原敬之\n\nカバー:藤村拓真/フジタク"
     },
     {
-      "title": "【超閲覧注意】グロいので苦手な方は見ないでください。 #6最終回 すーぱーうるとらうさぎらっしゅ/Riz(Riseca)実況プレイ",
+      "title": "【超閲覧注意】グロいので苦手な方は見ないでください。 #6最終回 すーぱーうるとらうさぎらっしゅ/Riz実況プレイ",
       "videoId": "Bna3rTAyVCo",
       "publishedAt": "2026-09-01",
       "description": "この動画で最終回です。\n内容があまりにも衝撃的過ぎるので一応閲覧注意を表記しておきました。\nおまけがあれば後日動画あげる予定です。"
     },
     {
-      "title": "【大絶叫注意】the house2 /Riz(Riseca)実況プレイ　ホラーゲーム　【ビックリ要素満載】",
+      "title": "【大絶叫注意】the house2 /Riz実況プレイ　ホラーゲーム　【ビックリ要素満載】",
       "videoId": "gxm4JdYCdwI",
       "publishedAt": "2026-08-30",
       "description": "ちょうど2010年リリースのthe house 2をプレイしました！\nこんだけ絶叫したの史上初かもしれない"
     },
     {
-      "title": "過去一沼りました。#5 すーぱーうるとらうさぎらっしゅ/Riz（Riseca）実況プレイ　ホラーゲーム",
+      "title": "過去一沼りました。#5 すーぱーうるとらうさぎらっしゅ/Riz実況プレイ　ホラーゲーム",
       "videoId": "g7wCypihC_8",
       "publishedAt": "2026-08-30",
       "description": "この謎解きは難しいですね。\n早送りですが実は2時間以上プレイしても分かりませんでした。"
@@ -191,7 +197,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "ノリとその場の勢いで"
     },
     {
-      "title": "【総合配信】狂い月/Riz(Riseca)リプレイ実況　最初から全エンド回収まで　・ホラーゲーム",
+      "title": "【総合配信】狂い月/Rizリプレイ実況　最初から全エンド回収まで　・ホラーゲーム",
       "videoId": "ZKDnkxi83Lk",
       "publishedAt": "2026-08-07",
       "description": "超絶久しぶりに狂い月をプレイしました。\n実は初見プレイの方では真エンドが回収できていなかったので、全エンド回収も兼ねて一からリプレイしています。\nこの動画では最初から最後まで分割なしの総合配信となります。\n\nところでなぜか今回めっちゃ呂律が回らない。吃音も出てるそうなのでどうかご理解お願いします。\n\n昔の実況　part１→ https://nakrel-visquet.com/watch.html?id=ADuE7y3hNAk\n　　　　　\n　　　　　part２→ https://nakrel-visquet.com/watch.html?id=nc8VjEIndLY\n\nその他最新のホラゲ実況もしてます！→ https://nakrel-visquet.com/watch.html?id=jWjMKufZG0E"
@@ -203,7 +209,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "今じゃねぇーー！！！！！"
     },
     {
-      "title": "【超閲覧注意】衝撃の事実が判明。 #4 すーぱーうるとらうさぎらっしゅ Riz(Riseca)実況プレイ 【ホラーゲーム】",
+      "title": "【超閲覧注意】衝撃の事実が判明。 #4 すーぱーうるとらうさぎらっしゅ Riz実況プレイ 【ホラーゲーム】",
       "videoId": "jWjMKufZG0E",
       "publishedAt": "2026-08-03",
       "description": "私はゲームにのめり込むとイタくなってしまうんですよ。\nあーあ、まーた黒歴史作っちゃった。\n\nそんな事よりも、今回は内容がえげつないので見る方は注意してね。特に食事中の方や精神的に弱い方は見ない事をおすすめします。ちゃんと警告したよ！？　これで何があっても自己責任だからね！？\n\n前回の動画→ https://nakrel-visquet.com/watch.html?id=t4J5R4UenKQ"
@@ -215,7 +221,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "A cover of \"Freezing Moon\" by the former black metal band BrackHands (disbanded), which was affiliated with YUKOV circle music"
     },
     {
-      "title": "【ホラーゲーム】新種が現れた！？ #3 すーぱーうるとらうさぎらっしゅ /Riz(Riseca)実況プレイ",
+      "title": "【ホラーゲーム】新種が現れた！？ #3 すーぱーうるとらうさぎらっしゅ /Riz実況プレイ",
       "videoId": "t4J5R4UenKQ",
       "publishedAt": "2026-08-01",
       "description": "家の地下に病棟？医療施設？とても巨大になっていく。更に内容も深まるばかり。\n赤ちゃんみたいな声の新種の化け物出てきた。トラップのように出てくるからちょっと厄介\n\n前回の動画→ https://nakrel-visquet.com/watch.html?id=Njcoa1X3R2E"
@@ -269,7 +275,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": ""
     },
     {
-      "title": "【ホラーゲーム】※超閲覧注意　食欲失せそう　#１ すーぱーうるとらうさぎらっしゅ！実況プレイ/Riz(Riseca)",
+      "title": "【ホラーゲーム】※超閲覧注意　食欲失せそう　#１ すーぱーうるとらうさぎらっしゅ！実況プレイ/Riz",
       "videoId": "eCofkVZCAes",
       "publishedAt": "2026-07-06",
       "description": "冗談抜きで怖いから閲覧注意で"
@@ -299,7 +305,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": ""
     },
     {
-      "title": "オオカミと赤ずきん実況プレイ/Riz(Riseca) #ノベルゲーム#童話",
+      "title": "オオカミと赤ずきん実況プレイ/Riz #ノベルゲーム#童話",
       "videoId": "czN41bET-Z0",
       "publishedAt": "2026-06-26",
       "description": "ホラゲじゃないから安心してね"
@@ -521,7 +527,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "タイトル：The house 実況プレイ/藤村拓真\n配信者：藤村拓真/フジタク\n発信元：NAKREL Studio"
     },
     {
-      "title": "#2 狂い月実況プレイ/Riz(Riseca)",
+      "title": "#2 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "nc8VjEIndLY",
       "publishedAt": "2026-02-15",
       "description": "タイトル：#2 狂い月実況プレイ/Riz\n配信者：Riseca\n発信元：NAKRELStudio"
@@ -533,7 +539,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "曲名：墨染の櫻〜Sleeping memory〜 \n\n原曲 : 幽雅に咲かせ、墨染の桜〜Border of Life / ネクロファンタジア\n編曲 : YUKOV BAND\n作詞 : Riseca\n\nサークル : YUKOV Circle Music\n\nAudio： https://youtu.be/lM0B3R-wsaU?si=ZfvFtbkBN5FW2CuE\n\nMV：https://www.youtube.com/watch?v=lO0Xl7hKfXU  ￼"
     },
     {
-      "title": "#1 狂い月実況プレイ/Riz(Riseca)",
+      "title": "#1 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "ADuE7y3hNAk",
       "publishedAt": "2026-02-08",
       "description": "配信者：Riseca\n発信元：NAKREL Studio"
@@ -867,6 +873,12 @@ const VISQUET_ARCHIVE_DATA = {
   ],
   "games": [
     {
+      "title": "part1 7回6失点初戦敗退です。パワプロ実況プレイ@Richard #パワフルプロ野球シリーズ",
+      "videoId": "CP0bKPT6L8I",
+      "publishedAt": "2026-12-27",
+      "description": ""
+    },
+    {
       "title": "#6 リベンジ試みるもまた大敗しました😭　マリオカートWii実況プレイ @ますはる46",
       "videoId": "ihNvj20gsbo",
       "publishedAt": "2026-12-17",
@@ -915,25 +927,25 @@ const VISQUET_ARCHIVE_DATA = {
       "description": ""
     },
     {
-      "title": "監禁されてる地下室からどう脱出する？　Hang Up /Riseca 実況プレイ　#ホラーゲーム",
+      "title": "監禁されてる地下室からどう脱出する？　Hang Up /Riz(Riseca) 実況プレイ　#ホラーゲーム",
       "videoId": "2k_1T47MvKM",
       "publishedAt": "2026-09-27",
       "description": "初めて3Dホラーゲームプレイしたけどめっちゃ新鮮な感じ。"
     },
     {
-      "title": "【超閲覧注意】グロいので苦手な方は見ないでください。 #6最終回 すーぱーうるとらうさぎらっしゅ/Riz(Riseca)実況プレイ",
+      "title": "【超閲覧注意】グロいので苦手な方は見ないでください。 #6最終回 すーぱーうるとらうさぎらっしゅ/Riz実況プレイ",
       "videoId": "Bna3rTAyVCo",
       "publishedAt": "2026-09-01",
       "description": "この動画で最終回です。\n内容があまりにも衝撃的過ぎるので一応閲覧注意を表記しておきました。\nおまけがあれば後日動画あげる予定です。"
     },
     {
-      "title": "【大絶叫注意】the house2 /Riz(Riseca)実況プレイ　ホラーゲーム　【ビックリ要素満載】",
+      "title": "【大絶叫注意】the house2 /Riz実況プレイ　ホラーゲーム　【ビックリ要素満載】",
       "videoId": "gxm4JdYCdwI",
       "publishedAt": "2026-08-30",
       "description": "ちょうど2010年リリースのthe house 2をプレイしました！\nこんだけ絶叫したの史上初かもしれない"
     },
     {
-      "title": "過去一沼りました。#5 すーぱーうるとらうさぎらっしゅ/Riz（Riseca）実況プレイ　ホラーゲーム",
+      "title": "過去一沼りました。#5 すーぱーうるとらうさぎらっしゅ/Riz実況プレイ　ホラーゲーム",
       "videoId": "g7wCypihC_8",
       "publishedAt": "2026-08-30",
       "description": "この謎解きは難しいですね。\n早送りですが実は2時間以上プレイしても分かりませんでした。"
@@ -963,19 +975,19 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "あまりにもダメだったので5分で終わりました。\n次回リベンジします。"
     },
     {
-      "title": "【総合配信】狂い月/Riz(Riseca)リプレイ実況　最初から全エンド回収まで　・ホラーゲーム",
+      "title": "【総合配信】狂い月/Rizリプレイ実況　最初から全エンド回収まで　・ホラーゲーム",
       "videoId": "ZKDnkxi83Lk",
       "publishedAt": "2026-08-07",
       "description": "超絶久しぶりに狂い月をプレイしました。\n実は初見プレイの方では真エンドが回収できていなかったので、全エンド回収も兼ねて一からリプレイしています。\nこの動画では最初から最後まで分割なしの総合配信となります。\n\nところでなぜか今回めっちゃ呂律が回らない。吃音も出てるそうなのでどうかご理解お願いします。\n\n昔の実況　part１→ https://nakrel-visquet.com/watch.html?id=ADuE7y3hNAk\n　　　　　\n　　　　　part２→ https://nakrel-visquet.com/watch.html?id=nc8VjEIndLY\n\nその他最新のホラゲ実況もしてます！→ https://nakrel-visquet.com/watch.html?id=jWjMKufZG0E"
     },
     {
-      "title": "【超閲覧注意】衝撃の事実が判明。 #4 すーぱーうるとらうさぎらっしゅ Riz(Riseca)実況プレイ 【ホラーゲーム】",
+      "title": "【超閲覧注意】衝撃の事実が判明。 #4 すーぱーうるとらうさぎらっしゅ Riz実況プレイ 【ホラーゲーム】",
       "videoId": "jWjMKufZG0E",
       "publishedAt": "2026-08-03",
       "description": "私はゲームにのめり込むとイタくなってしまうんですよ。\nあーあ、まーた黒歴史作っちゃった。\n\nそんな事よりも、今回は内容がえげつないので見る方は注意してね。特に食事中の方や精神的に弱い方は見ない事をおすすめします。ちゃんと警告したよ！？　これで何があっても自己責任だからね！？\n\n前回の動画→ https://nakrel-visquet.com/watch.html?id=t4J5R4UenKQ"
     },
     {
-      "title": "【ホラーゲーム】新種が現れた！？ #3 すーぱーうるとらうさぎらっしゅ /Riz(Riseca)実況プレイ",
+      "title": "【ホラーゲーム】新種が現れた！？ #3 すーぱーうるとらうさぎらっしゅ /Riz実況プレイ",
       "videoId": "t4J5R4UenKQ",
       "publishedAt": "2026-08-01",
       "description": "家の地下に病棟？医療施設？とても巨大になっていく。更に内容も深まるばかり。\n赤ちゃんみたいな声の新種の化け物出てきた。トラップのように出てくるからちょっと厄介\n\n前回の動画→ https://nakrel-visquet.com/watch.html?id=Njcoa1X3R2E"
@@ -1005,7 +1017,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "操作むずい"
     },
     {
-      "title": "【ホラーゲーム】※超閲覧注意　食欲失せそう　#１ すーぱーうるとらうさぎらっしゅ！実況プレイ/Riz(Riseca)",
+      "title": "【ホラーゲーム】※超閲覧注意　食欲失せそう　#１ すーぱーうるとらうさぎらっしゅ！実況プレイ/Riz",
       "videoId": "eCofkVZCAes",
       "publishedAt": "2026-07-06",
       "description": "冗談抜きで怖いから閲覧注意で"
@@ -1017,7 +1029,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "絶対おかしい"
     },
     {
-      "title": "オオカミと赤ずきん実況プレイ/Riz(Riseca) #ノベルゲーム#童話",
+      "title": "オオカミと赤ずきん実況プレイ/Riz #ノベルゲーム#童話",
       "videoId": "czN41bET-Z0",
       "publishedAt": "2026-06-26",
       "description": "ホラゲじゃないから安心してね"
@@ -1161,13 +1173,13 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "タイトル：The house 実況プレイ/藤村拓真\n配信者：藤村拓真/フジタク\n発信元：NAKREL Studio"
     },
     {
-      "title": "#2 狂い月実況プレイ/Riz(Riseca)",
+      "title": "#2 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "nc8VjEIndLY",
       "publishedAt": "2026-02-15",
       "description": "タイトル：#2 狂い月実況プレイ/Riz\n配信者：Riseca\n発信元：NAKRELStudio"
     },
     {
-      "title": "#1 狂い月実況プレイ/Riz(Riseca)",
+      "title": "#1 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "ADuE7y3hNAk",
       "publishedAt": "2026-02-08",
       "description": "配信者：Riseca\n発信元：NAKREL Studio"
@@ -1307,7 +1319,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": ""
     },
     {
-      "title": "#1 狂い月実況プレイ/Riz(Riseca)",
+      "title": "#1 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "ADuE7y3hNAk",
       "publishedAt": "2026-02-08",
       "description": "配信者：Riseca\n発信元：NAKREL Studio"
@@ -1337,7 +1349,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "配信者：Richard\n発信元：NAKREL Studio"
     },
     {
-      "title": "#2 狂い月実況プレイ/Riz(Riseca)",
+      "title": "#2 狂い月実況プレイ/Hinata(Riz)",
       "videoId": "nc8VjEIndLY",
       "publishedAt": "2026-02-15",
       "description": "タイトル：#2 狂い月実況プレイ/Riz\n配信者：Riseca\n発信元：NAKRELStudio"
@@ -1493,7 +1505,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": ""
     },
     {
-      "title": "オオカミと赤ずきん実況プレイ/Riz(Riseca) #ノベルゲーム#童話",
+      "title": "オオカミと赤ずきん実況プレイ/Riz #ノベルゲーム#童話",
       "videoId": "czN41bET-Z0",
       "publishedAt": "2026-06-26",
       "description": "ホラゲじゃないから安心してね"
@@ -1511,7 +1523,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "絶対おかしい"
     },
     {
-      "title": "【ホラーゲーム】※超閲覧注意　食欲失せそう　#１ すーぱーうるとらうさぎらっしゅ！実況プレイ/Riz(Riseca)",
+      "title": "【ホラーゲーム】※超閲覧注意　食欲失せそう　#１ すーぱーうるとらうさぎらっしゅ！実況プレイ/Riz",
       "videoId": "eCofkVZCAes",
       "publishedAt": "2026-07-06",
       "description": "冗談抜きで怖いから閲覧注意で"
@@ -1559,7 +1571,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "もはや才能レベル"
     },
     {
-      "title": "【ホラーゲーム】新種が現れた！？ #3 すーぱーうるとらうさぎらっしゅ /Riz(Riseca)実況プレイ",
+      "title": "【ホラーゲーム】新種が現れた！？ #3 すーぱーうるとらうさぎらっしゅ /Riz実況プレイ",
       "videoId": "t4J5R4UenKQ",
       "publishedAt": "2026-08-01",
       "description": "家の地下に病棟？医療施設？とても巨大になっていく。更に内容も深まるばかり。\n赤ちゃんみたいな声の新種の化け物出てきた。トラップのように出てくるからちょっと厄介\n\n前回の動画→ https://nakrel-visquet.com/watch.html?id=Njcoa1X3R2E"
@@ -1571,7 +1583,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "A cover of \"Freezing Moon\" by the former black metal band BrackHands (disbanded), which was affiliated with YUKOV circle music"
     },
     {
-      "title": "【超閲覧注意】衝撃の事実が判明。 #4 すーぱーうるとらうさぎらっしゅ Riz(Riseca)実況プレイ 【ホラーゲーム】",
+      "title": "【超閲覧注意】衝撃の事実が判明。 #4 すーぱーうるとらうさぎらっしゅ Riz実況プレイ 【ホラーゲーム】",
       "videoId": "jWjMKufZG0E",
       "publishedAt": "2026-08-03",
       "description": "私はゲームにのめり込むとイタくなってしまうんですよ。\nあーあ、まーた黒歴史作っちゃった。\n\nそんな事よりも、今回は内容がえげつないので見る方は注意してね。特に食事中の方や精神的に弱い方は見ない事をおすすめします。ちゃんと警告したよ！？　これで何があっても自己責任だからね！？\n\n前回の動画→ https://nakrel-visquet.com/watch.html?id=t4J5R4UenKQ"
@@ -1583,7 +1595,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "今じゃねぇーー！！！！！"
     },
     {
-      "title": "【総合配信】狂い月/Riz(Riseca)リプレイ実況　最初から全エンド回収まで　・ホラーゲーム",
+      "title": "【総合配信】狂い月/Rizリプレイ実況　最初から全エンド回収まで　・ホラーゲーム",
       "videoId": "ZKDnkxi83Lk",
       "publishedAt": "2026-08-07",
       "description": "超絶久しぶりに狂い月をプレイしました。\n実は初見プレイの方では真エンドが回収できていなかったので、全エンド回収も兼ねて一からリプレイしています。\nこの動画では最初から最後まで分割なしの総合配信となります。\n\nところでなぜか今回めっちゃ呂律が回らない。吃音も出てるそうなのでどうかご理解お願いします。\n\n昔の実況　part１→ https://nakrel-visquet.com/watch.html?id=ADuE7y3hNAk\n　　　　　\n　　　　　part２→ https://nakrel-visquet.com/watch.html?id=nc8VjEIndLY\n\nその他最新のホラゲ実況もしてます！→ https://nakrel-visquet.com/watch.html?id=jWjMKufZG0E"
@@ -1625,19 +1637,19 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "コンピューターがチートすんなや\n\nとうとうこの日がやってまいりました。いよいよノーマルエンド回収です！\n真エンディングはのちの番外編で回収する予定です。"
     },
     {
-      "title": "過去一沼りました。#5 すーぱーうるとらうさぎらっしゅ/Riz（Riseca）実況プレイ　ホラーゲーム",
+      "title": "過去一沼りました。#5 すーぱーうるとらうさぎらっしゅ/Riz実況プレイ　ホラーゲーム",
       "videoId": "g7wCypihC_8",
       "publishedAt": "2026-08-30",
       "description": "この謎解きは難しいですね。\n早送りですが実は2時間以上プレイしても分かりませんでした。"
     },
     {
-      "title": "【大絶叫注意】the house2 /Riz(Riseca)実況プレイ　ホラーゲーム　【ビックリ要素満載】",
+      "title": "【大絶叫注意】the house2 /Riz実況プレイ　ホラーゲーム　【ビックリ要素満載】",
       "videoId": "gxm4JdYCdwI",
       "publishedAt": "2026-08-30",
       "description": "ちょうど2010年リリースのthe house 2をプレイしました！\nこんだけ絶叫したの史上初かもしれない"
     },
     {
-      "title": "【超閲覧注意】グロいので苦手な方は見ないでください。 #6最終回 すーぱーうるとらうさぎらっしゅ/Riz(Riseca)実況プレイ",
+      "title": "【超閲覧注意】グロいので苦手な方は見ないでください。 #6最終回 すーぱーうるとらうさぎらっしゅ/Riz実況プレイ",
       "videoId": "Bna3rTAyVCo",
       "publishedAt": "2026-09-01",
       "description": "この動画で最終回です。\n内容があまりにも衝撃的過ぎるので一応閲覧注意を表記しておきました。\nおまけがあれば後日動画あげる予定です。"
@@ -1655,7 +1667,7 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "#ナイトオブナイツ　#るーぷるーぷるーぷ\n\nナイトオブナイツ✖️るーぷるーぷるーぷの東方アレンジ曲"
     },
     {
-      "title": "監禁されてる地下室からどう脱出する？　Hang Up /Riseca 実況プレイ　#ホラーゲーム",
+      "title": "監禁されてる地下室からどう脱出する？　Hang Up /Riz(Riseca) 実況プレイ　#ホラーゲーム",
       "videoId": "2k_1T47MvKM",
       "publishedAt": "2026-09-27",
       "description": "初めて3Dホラーゲームプレイしたけどめっちゃ新鮮な感じ。"
