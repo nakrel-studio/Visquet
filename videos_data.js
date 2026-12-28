@@ -1,9 +1,15 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/27/2026, 7:28:56 PM
+ * Generated: 12/28/2026, 5:43:04 PM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
+    {
+      "title": "【ホラーゲーム】#2 理不尽な仕打ちと沼りのツーコンボ。 青鬼実況プレイ ＠藤村拓真/フジタク",
+      "videoId": "Fjqu4YSvaKU",
+      "publishedAt": "2026-12-28",
+      "description": "過去一ぬまりました。これヒントなしでできたら何かの賞欲しいくらい難しい。\n\nダウンロードリンク貼っておきます↓\n\nApp store→ https://apps.apple.com/jp/app/%E9%9D%92%E9%AC%BC/id1249924192\n\nGoogle Play store→ https://play.google.com/store/apps/details?id=jp.uuum.blueman1&pcampaignid=web_share"
+    },
     {
       "title": "part1 7回6失点初戦敗退です。パワプロ実況プレイ@Richard #パワフルプロ野球シリーズ",
       "videoId": "CP0bKPT6L8I",
@@ -872,6 +878,12 @@ const VISQUET_ARCHIVE_DATA = {
     }
   ],
   "games": [
+    {
+      "title": "【ホラーゲーム】#2 理不尽な仕打ちと沼りのツーコンボ。 青鬼実況プレイ ＠藤村拓真/フジタク",
+      "videoId": "Fjqu4YSvaKU",
+      "publishedAt": "2026-12-28",
+      "description": "過去一ぬまりました。これヒントなしでできたら何かの賞欲しいくらい難しい。\n\nダウンロードリンク貼っておきます↓\n\nApp store→ https://apps.apple.com/jp/app/%E9%9D%92%E9%AC%BC/id1249924192\n\nGoogle Play store→ https://play.google.com/store/apps/details?id=jp.uuum.blueman1&pcampaignid=web_share"
+    },
     {
       "title": "part1 7回6失点初戦敗退です。パワプロ実況プレイ@Richard #パワフルプロ野球シリーズ",
       "videoId": "CP0bKPT6L8I",
