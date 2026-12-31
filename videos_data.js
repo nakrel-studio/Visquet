@@ -1,9 +1,21 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/31/2026, 5:36:18 AM
+ * Generated: 12/31/2026, 9:14:35 PM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
+    {
+      "title": "年越し氷水ぶっかけチャレンジしてみた！＠藤村拓真/フジタク",
+      "videoId": "6JlB1sruB8E",
+      "publishedAt": "2026-12-31",
+      "description": "今年もよろしく！"
+    },
+    {
+      "title": "第一回 大乱闘スマッシュブラザーズX年末トーナメント/＠Riseca実況プレイ",
+      "videoId": "xcizICRRWXk",
+      "publishedAt": "2026-12-31",
+      "description": "年末最後の生配信です。良いお年を"
+    },
     {
       "title": "part2 年末大勝利を果たしました！良いお年を。パワプロ実況プレイ@Richard #パワフルプロ野球シリーズ",
       "videoId": "YfvOolC-Es0",
@@ -885,6 +897,12 @@ const VISQUET_ARCHIVE_DATA = {
   ],
   "games": [
     {
+      "title": "第一回 大乱闘スマッシュブラザーズX年末トーナメント/＠Riseca実況プレイ",
+      "videoId": "xcizICRRWXk",
+      "publishedAt": "2026-12-31",
+      "description": "年末最後の生配信です。良いお年を"
+    },
+    {
       "title": "part2 年末大勝利を果たしました！良いお年を。パワプロ実況プレイ@Richard #パワフルプロ野球シリーズ",
       "videoId": "YfvOolC-Es0",
       "publishedAt": "2026-12-31",
@@ -1223,6 +1241,12 @@ const VISQUET_ARCHIVE_DATA = {
       "description": "曲名：墨染の櫻〜Sleeping memory〜 \n\n原曲 : 幽雅に咲かせ、墨染の桜〜Border of Life / ネクロファンタジア\n編曲 : YUKOV BAND\n作詞 : Riseca\n歌 : Riseca\n\nサークル : YUKOV Circle Music\n\nhttps://youtu.be/lO0Xl7hKfXU?si=zLYmyvxPardP3yqo"
     },
     {
+      "title": "るーぷるーぷるーぷ",
+      "videoId": "q2NnozX8XlM",
+      "publishedAt": "2026-05-16",
+      "description": "前の動画が音割れしてました\n\nYUKOVインスト曲1st\n\nhttps://on.soundcloud.com/xWvMdNi8JurgOE2v5W"
+    },
+    {
       "title": "「どんなときも」を藤村拓真／フジタクが弾き語ってみた【伴奏あり】",
       "videoId": "VZwUbnp0Vvg",
       "publishedAt": "2026-06-23",
@@ -1233,12 +1257,6 @@ const VISQUET_ARCHIVE_DATA = {
       "videoId": "jOzfxpV15gg",
       "publishedAt": "2025-05-04",
       "description": "楽曲名: One Ray of Light\n\n作詞作曲 : YUKOV Circle Music\n編曲 :YUKOV BAND\nvocal : Riseca\n\nサークル: YUKOV Circle Music\n—————————————————————————\nご視聴ありがとうございます!\n\nYUKOVは東方vocal、オリジナル曲の楽曲制作と歌ってみた動画で活動しています。\n配信先は主にYouTube、SoundCloud等で制作した楽曲を配信する予定です。\n\n⇓offvocal⇓\nhttps://youtu.be/Cyvbtt-QQe0?si=zfw1EW9SUPxgMQrL"
-    },
-    {
-      "title": "るーぷるーぷるーぷ",
-      "videoId": "q2NnozX8XlM",
-      "publishedAt": "2026-05-16",
-      "description": "前の動画が音割れしてました\n\nYUKOVインスト曲1st\n\nhttps://on.soundcloud.com/xWvMdNi8JurgOE2v5W"
     },
     {
       "title": "【東方vocal】【cover】少女フラクタル－彷徨いの冥~天/Vo.Riseca&Wiran /YUKOV Circle Music【ロシア語字幕付き】",
