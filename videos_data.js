@@ -1,9 +1,15 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/30/2026, 9:07:14 PM
+ * Generated: 12/31/2026, 5:36:18 AM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
+    {
+      "title": "part2 年末大勝利を果たしました！良いお年を。パワプロ実況プレイ@Richard #パワフルプロ野球シリーズ",
+      "videoId": "YfvOolC-Es0",
+      "publishedAt": "2026-12-31",
+      "description": "みなさん良いお年を。また来年会いましょう！"
+    },
     {
       "title": "【ホラーゲーム】#2 理不尽な仕打ちと沼りのツーコンボ。 青鬼実況プレイ ＠藤村拓真/フジタク",
       "videoId": "Fjqu4YSvaKU",
@@ -878,6 +884,12 @@ const VISQUET_ARCHIVE_DATA = {
     }
   ],
   "games": [
+    {
+      "title": "part2 年末大勝利を果たしました！良いお年を。パワプロ実況プレイ@Richard #パワフルプロ野球シリーズ",
+      "videoId": "YfvOolC-Es0",
+      "publishedAt": "2026-12-31",
+      "description": "みなさん良いお年を。また来年会いましょう！"
+    },
     {
       "title": "【ホラーゲーム】#2 理不尽な仕打ちと沼りのツーコンボ。 青鬼実況プレイ ＠藤村拓真/フジタク",
       "videoId": "Fjqu4YSvaKU",
