@@ -1,17 +1,17 @@
 /**
  * Visquet Static Archive Data Source
- * Generated: 12/31/2026, 9:14:35 PM
+ * Generated: 1/1/2027, 2:04:03 AM
  */
 const VISQUET_ARCHIVE_DATA = {
   "all": [
     {
-      "title": "年越し氷水ぶっかけチャレンジしてみた！＠藤村拓真/フジタク",
+      "title": "141231生配信アーカイブ　年越し氷水ぶっかけチャレンジしてみた！＠藤村拓真/フジタク",
       "videoId": "6JlB1sruB8E",
       "publishedAt": "2026-12-31",
       "description": "今年もよろしく！"
     },
     {
-      "title": "第一回 大乱闘スマッシュブラザーズX年末トーナメント/＠Riseca実況プレイ",
+      "title": "141231生配信アーカイブ　第一回 大乱闘スマッシュブラザーズX年末トーナメント/＠Riseca実況プレイ",
       "videoId": "xcizICRRWXk",
       "publishedAt": "2026-12-31",
       "description": "年末最後の生配信です。良いお年を"
@@ -897,7 +897,7 @@ const VISQUET_ARCHIVE_DATA = {
   ],
   "games": [
     {
-      "title": "第一回 大乱闘スマッシュブラザーズX年末トーナメント/＠Riseca実況プレイ",
+      "title": "141231生配信アーカイブ　第一回 大乱闘スマッシュブラザーズX年末トーナメント/＠Riseca実況プレイ",
       "videoId": "xcizICRRWXk",
       "publishedAt": "2026-12-31",
       "description": "年末最後の生配信です。良いお年を"
